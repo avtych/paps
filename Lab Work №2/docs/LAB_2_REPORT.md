@@ -42,7 +42,7 @@
 
 ### Диаграмма
 
-![System Context](./c4/01-context.png)
+![System Context](./c4/01-context.jpg)
 
 ### Описание элементов
 
@@ -73,7 +73,7 @@
 
 ### Диаграмма
 
-![Containers](./c4/02-containers.png)
+![Containers](./c4/02-containers.jpg)
 
 ### Описание контейнеров
 
@@ -101,7 +101,7 @@
 
 ### Диаграмма
 
-![Components API](./c4/03-components-api.png)
+![Components API](./c4/03-components-api.jpg)
 
 ### Описание компонентов
 
@@ -128,7 +128,7 @@
 
 ### Диаграмма
 
-![Components Game Session Server](./c4/04-components-game.png)
+![Components Game Session Server](./c4/04-components-game.jpg)
 
 ### Описание компонентов
 
